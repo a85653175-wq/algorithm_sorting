@@ -1,0 +1,23 @@
+# 환경 변수 및 시크릿 파일 제외
+.env
+.env.*
+*.env
+
+# 인증 키 및 GAS 설정 파일 제외
+.clasprc.json
+*.json
+!package.json
+
+# Python 가상환경 및 캐시 제외
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+ai-class-env/
+venv/
+.venv/
+
+# OS 및 에디터 설정 제외
+.DS_Store
+Thumbs.db
+.vscode/
